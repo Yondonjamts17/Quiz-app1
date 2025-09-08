@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8" />
+  <title>Quiz App with Admin Panel</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="quiz-container">
+    <h1>🧠 Quiz App</h1>
+
+    <!-- 🔐 Admin Login Form -->
+    <div id="loginForm">
+      <h3>🔐 Админ нэвтрэх</h3>
+      <input type="text" id="username" placeholder="Нэр (admin)" />
+      <input type="password" id="password" placeholder="Нууц үг (1234)" />
+      <button onclick="login()">Нэвтрэх</button>
+    </div>
+
+    <!-- ✅ Quiz -->
+    <div id="quiz" style="display: none;">
+      <p id="question">Асуулт энд гарна</p>
+      <p id="timer" style="font-weight:bold; color: red;"></p>
+      <div id="answers"></div>
+      <button id="nextBtn">Дараах</button>
+    </div>
+
+    <!-- ✅ Result -->
+    <div id="result" style="display: none;"></div>
+
+    <!-- ✅ Admin Panel -->
+    <div id="adminPanel" class="add-question-container" style="display: none;">
+      <h3>📝 Шинэ асуулт нэмэх</h3>
+      <input type="text" id="newQuestion" placeholder="Асуулт бичнэ үү" />
+      <input type="text" id="answer1" placeholder="Сонголт 1" />
+      <input type="text" id="answer2" placeholder="Сонголт 2" />
+      <input type="text" id="answer3" placeholder="Сонголт 3" />
+      <input type="text" id="answer4" placeholder="Сонголт 4" />
+      <input type="text" id="correctAnswer" placeholder="Зөв хариулт" />
+      <button onclick="addNewQuestion()">➕ Асуулт нэмэх</button>
+      <button onclick="deleteAllQuestions()" style="background-color:red; color:white;">🗑️ Асуултуудыг устгах</button>
+      <button onclick="logout()" style="margin-top:10px;">🚪 Гарах</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
